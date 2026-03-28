@@ -1,0 +1,98 @@
+📖 CARA BERMAIN UNDERCOVER
+
+aplikasi ini memiliki 2 mode permainan:
+
+━━━━━━━━━━━━━━━
+🌐 ONLINE MODE
+━━━━━━━━━━━━━━━
+game dilakukan di hp player masing-masing
+1. Host menekan Create Room
+2. aplikasi akan membuat ROOM ID
+3. Host membagikan ROOM ID kepada teman
+4. player lain menekan Join Game
+5. Masukkan ROOM ID untuk bergabung
+6. Host menekan Start Game
+7. Semua player menerima kata di masing-masing hp
+8. clue round 1, Setiap player input/memberi clue secara bergantian, masing masing selama 30 detik, contoh konten:
+Clue round 1
+
+Player1 - clue round1|clue round1
+Player2 - clue round1|clue round1
+Player3 - clue round1|clue round1
+
+Giliran Player(random dari sistem) memberi clue
+
+- jika clue sama, maka akan ada peringatan dan player wajib memberikan ulang clue dengan Waktu yang tersisa
+- terdapat kondisi jika player tidak memberikan clue atau kehabisan waktu selama clue round 1, maka player otomatis akan memvoting dirinya sendiri
+
+9. Setelah semua clue diberikan → Voting round 1 dengan realtime inputan dari setiap player dengan Waktu 20detik, player yang mendapatkan vote terbanyak akan tereliminasi dan terdapat notifikasi atau tampilan nama dan role player
+a. jika undercover ter vote/terpilih, maka game akan selesai civilian menang dan player civilian akan mendapatkan 1 score masing-masing serta undercover tidak mendapatkan score. 
+b. tetapi jika voting pertama ternyata yang tepilih adalah civilian dan bukan undercover maka akan di lanjutkan ke sesi clue round 2, serta player civilian yang terpilih di voting round 1 tidak akan mendapatkan score.
+c. jika hasil vote imbang, maka player dengan nilai vote imbang akan memainkan mini game Batu-Gunting-Kertas, yang kalah akan tereliminasi 
+10.clue round 2, Setiap player memberi clue secara bergantian, masing masing selama 30 detik, tetapi player civilian yang tereliminasi tidak ikut di clue round 2, contoh konten:
+Clue round 2
+
+Player1 - clue round1|clue round1|clue round2
+Player2 - clue round1|clue round1|clue round2
+Player3 - clue round1|clue round1|clue round2
+
+Giliran Player(random dari sistem) memberi clue
+
+- jika clue sama, maka akan ada peringatan dan player wajib memberikan ulang clue dengan Waktu yang tersisa
+- terdapat kondisi jika player tidak memberikan clue atau kehabisan waktu selama clue round 2, maka player otomatis akan memvoting dirinya sendiri.
+
+11. Setelah semua clue diberikan → Voting round 2 dengan realtime inputan dari setiap player dengan Waktu 20detik
+a. jika undercover ter vote, maka game akan selesai civilian menang dan player civilian yang masih bertahan di voting round 2 akan mendapatkan 1 score masing-masing serta undercover tidak mendapatkan score 
+b. jika undervocer tidak ter vote, maka game akan selesai undervocer menang dan player undercover akan mendapatkan 2 score serta player civilian tidak mendapatkan score.
+c. jika hasil vote imbang, maka player dengan nilai vote imbang akan memainkan mini game Batu-Gunting-Kertas, yang kalah akan tereliminasi
+
+
+12. pada saat round game selesai nantinya kan menampilkan player pemenang dan akan memunculkan kata civilian dan kata undercover serta kategorinya, dan juga menampilkan perolehan score dari setiap player. tambahkan tombol next round, reset score dan selesai.
+a. ketika klik next round nantinya player akan ikut kembali semua dan score dari masing-masing player tetap tersimpan dan bertambah setelah menyelesaikan next round selanjutnya, alur:
+Next Round ditekan-> player masuk otomatis dengan room id yang sebelumnya-> host lihat waiting room->player lain masih bisa join dengan room id-> host start round dan permainan berulang dari no 7. semua player menerima kata di masing-masing hp.
+c. ketika klik reset score nantinya score dari setiap player akan menjadi bernilai 0
+d. ketika klik selesai nantinya game akan selesai dan menampilkan urutan perolehan score tertinggi hingga terendah, buatkan tampilan seperti podium untuk juara 1, 2, 3
+
+
+━━━━━━━━━━━━━━━
+🎮 OFFLINE MODE
+━━━━━━━━━━━━━━━
+game dilakukan di 1 hp saja
+1. Masukkan jumlah player
+2. Masukkan nama player dipisahkan koma
+3. Setiap player membuka kata secara bergantian
+4. clue round 1, Sistem merandom urutan pemberian clue tanpa input dan batas waktu
+5. vote round 1, memilih player yang ingin di eliminasi tanpa batas waktu
+6. player yang mendapatkan vote terbanyak akan tereliminasi dan terdapat notifikasi atau tampilan nama dan role player
+a. jika undercover ter vote/terpilih, maka game akan selesai civilian menang dan player civilian akan mendapatkan 1 score masing-masing serta undercover tidak mendapatkan score. 
+b. tetapi jika voting pertama ternyata yang tepilih adalah civilian dan bukan undercover maka akan di lanjutkan ke sesi clue round 2, serta player civilian yang terpilih di voting round 1 tidak akan mendapatkan score.
+7. Sistem merandom urutan pemberian clue round 2, tetapi player civilian yang tereliminasi tidak ikut di clue round 2
+8. Vote round 2, memilih player yang ingin di eliminasi tanpa batas waktu
+a. jika undercover ter vote, maka game akan selesai civilian menang dan player civilian yang masih bertahan di voting round 2 akan mendapatkan 1 score masing-masing serta undercover tidak mendapatkan score 
+b. jika undervocer tidak ter vote, maka game akan selesai undervocer menang dan player undercover akan mendapatkan 2 score serta player civilian tidak mendapatkan score.
+9. pada saat round game selesai nantinya kan menampilkan player pemenang dan akan memunculkan kata civilian dan kata undercover serta kategorinya, dan juga menampilkan perolehan score dari setiap player. tambahkan tombol next round, edit player, reset score dan selesai.
+a. ketika klik next round nantinya player akan ikut kembali semua (tanpa memasukkan nama Kembali) dan score dari masing-masing player tetap tersimpan dan bertambah setelah menyelesaikan next round selanjutnya. game berulang dari no 3. setiap player membuka kata secara bergantian
+b. ketika klik edit player nantinya akan ada fitur untuk mengubah nama dari masing-masing player, menambah player baru, dan memilih untuk menghapus player.
+c. ketika klik reset score nantinya score dari setiap player akan menjadi bernilai 0 d. ketika klik selesai nantinya game akan selesai dan menampilkan urutan perolehan score tertinggi hingga terendah, buatkan tampilan seperti podium untuk juara 1, 2, 3
+
+━━━━━━━━━━━━━━━
+🎯 INFORMASI GAME
+━━━━━━━━━━━━━━━
+🎯 Tujuan Game
+Civilian harus menemukan siapa undercover.
+Undercover harus menyamar tanpa ketahuan.
+
+🕵️ Role
+• Civilian → mendapat kata utama
+• Undercover → mendapat kata yang mirip
+
+💡 Clue Round
+Setiap player memberi clue tentang kata mereka.
+Clue tidak boleh sama dengan player lain.
+
+🗳 Voting
+Semua player memilih siapa yang dicurigai.
+
+🏆 Skor
+Civilian menang → +1 poin
+Undercover menang → +2 poin

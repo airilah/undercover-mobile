@@ -1,0 +1,420 @@
+ALAT TULIS|Ballpoint|Pulpen
+ALAT TULIS|Pulpen|Ballpoint
+ALAT TULIS|Buku|Notebook
+ALAT TULIS|Notebook|Buku
+ALAT TULIS|Spidol|Marker
+ALAT TULIS|Marker|Spidol
+ALAT TULIS|Pensil|Pensil Mekanik
+ALAT TULIS|Pensil Mekanik|Pensil
+ALAT TULIS|Penghapus|Tipe X
+ALAT TULIS|Tipe X|Penghapus
+ALAT TULIS|Map|Folder
+ALAT TULIS|Folder|Map
+ALAT TULIS|Penggaris|Meteran
+ALAT TULIS|Meteran|Penggaris
+ALAT TULIS|Stapler|Paper Clip
+ALAT TULIS|Paper Clip|Stapler
+ALAT TULIS|Kertas|Karton
+ALAT TULIS|Karton|Kertas
+ALAT TULIS|Tinta|Cat Air
+ALAT TULIS|Cat Air|Tinta
+BUAH|Jeruk|Lemon
+BUAH|Lemon|Jeruk
+BUAH|Mangga|Pepaya
+BUAH|Pepaya|Mangga
+BUAH|Alpukat|Mentega
+BUAH|Mentega|Alpukat
+BUAH|Nangka|Cempedak
+BUAH|Cempedak|Nangka
+BUAH|Strawberry|Raspberry
+BUAH|Raspberry|Strawberry
+BUAH|Apel|Pir
+BUAH|Pir|Apel
+BUAH|Anggur|Kismis
+BUAH|Kismis|Anggur
+BUAH|Melon|Semangka
+BUAH|Semangka|Melon
+BUAH|Pisang|Terong
+BUAH|Terong|Pisang
+BUAH|Jagung|Timun
+BUAH|Timun|Jagung
+BUAH|Durian|Nangka
+BUAH|Nangka|Durian
+BUAH|Kelengkeng|Leci
+BUAH|Leci|Kelengkeng
+BUAH|Salak|Sawo
+BUAH|Sawo|Salak
+BUAH|Nanas|Sirsak
+BUAH|Sirsak|Nanas
+BUAH|Blackberry|Blueberry
+BUAH|Blueberry|Blackberry
+BUAH|Ceri|Delima
+BUAH|Delima|Ceri
+HEWAN|Harimau|Macan
+HEWAN|Macan|Harimau
+HEWAN|Kambing|Domba
+HEWAN|Domba|Kambing
+HEWAN|Angsa|Bebek
+HEWAN|Bebek|Angsa
+HEWAN|Ayam|Kalkun
+HEWAN|Kalkun|Ayam
+HEWAN|Hiu|Paus
+HEWAN|Paus|Hiu
+HEWAN|Anjing|Serigala
+HEWAN|Serigala|Anjing
+HEWAN|Kucing|Singa
+HEWAN|Singa|Kucing
+HEWAN|Jerapah|Unta
+HEWAN|Unta|Jerapah
+HEWAN|Rusa|Kijang
+HEWAN|Kijang|Rusa
+HEWAN|Tikus|Hamster
+HEWAN|Hamster|Tikus
+HEWAN|Elang|Rajawali
+HEWAN|Rajawali|Elang
+HEWAN|Lumba Lumba|Pesut
+HEWAN|Pesut|Lumba Lumba
+HEWAN|Kerbau|Sapi
+HEWAN|Sapi|Kerbau
+HEWAN|Kuda|Keledai
+HEWAN|Keledai|Kuda
+HEWAN|Buaya|Aligator
+HEWAN|Aligator|Buaya
+MAKANAN|Bakso|Siomay
+MAKANAN|Siomay|Bakso
+MAKANAN|Mie|Ramen
+MAKANAN|Ramen|Mie
+MAKANAN|Burger|Sandwich
+MAKANAN|Sandwich|Burger
+MAKANAN|Rendang|Gulai
+MAKANAN|Gulai|Rendang
+MAKANAN|Sushi|Sashimi
+MAKANAN|Sashimi|Sushi
+MAKANAN|Pizza|Calzone
+MAKANAN|Calzone|Pizza
+MAKANAN|Nasi|Bubur
+MAKANAN|Bubur|Nasi
+MAKANAN|Donat|Roti
+MAKANAN|Roti|Donat
+MAKANAN|Sate|Kebab
+MAKANAN|Kebab|Sate
+MAKANAN|Steak|Bbq
+MAKANAN|Bbq|Steak
+MAKANAN|Dim Sum|Siomay
+MAKANAN|Siomay|Dim Sum
+MAKANAN|Takoyaki|Okonomiyaki
+MAKANAN|Okonomiyaki|Takoyaki
+MAKANAN|Lasagna|Spaghetti
+MAKANAN|Spaghetti|Lasagna
+MAKANAN|Martabak|Terang Bulan
+MAKANAN|Terang Bulan|Martabak
+MAKANAN|Gado Gado|Ketoprak
+MAKANAN|Ketoprak|Gado Gado
+MINUMAN|Kopi|Espresso
+MINUMAN|Espresso|Kopi
+MINUMAN|Teh|Matcha
+MINUMAN|Matcha|Teh
+MINUMAN|Susu|Yogurt
+MINUMAN|Yogurt|Susu
+MINUMAN|Cola|Soda
+MINUMAN|Soda|Cola
+MINUMAN|Jus Jeruk|Limun
+MINUMAN|Limun|Jus Jeruk
+MINUMAN|Air Putih|Air Mineral
+MINUMAN|Air Mineral|Air Putih
+MINUMAN|Cappuccino|Latte
+MINUMAN|Latte|Cappuccino
+MINUMAN|Sirup|Madu
+MINUMAN|Madu|Sirup
+MINUMAN|Smoothie|Milkshake
+MINUMAN|Milkshake|Smoothie
+MINUMAN|Boba|Cendol
+MINUMAN|Cendol|Boba
+OLAHARAGA|Futsal|Sepakbola
+OLAHARAGA|Sepakbola|Futsal
+OLAHARAGA|Badminton|Tenis
+OLAHARAGA|Tenis|Badminton
+OLAHARAGA|Karate|Taekwondo
+OLAHARAGA|Taekwondo|Karate
+OLAHARAGA|Maraton|Lari
+OLAHARAGA|Lari|Maraton
+OLAHARAGA|Angkat Besi|Panco
+OLAHARAGA|Panco|Angkat Besi
+OLAHARAGA|Basket|Voli
+OLAHARAGA|Voli|Basket
+OLAHARAGA|Renang|Selam
+OLAHARAGA|Selam|Renang
+OLAHARAGA|Biliar|Bowling
+OLAHARAGA|Bowling|Biliar
+OLAHARAGA|Skateboard|Sepatu Roda
+OLAHARAGA|Sepatu Roda|Skateboard
+OLAHARAGA|Pingpong|Tenis Meja
+OLAHARAGA|Tenis Meja|Pingpong
+PAKAIAN|Kemeja|Blazer
+PAKAIAN|Blazer|Kemeja
+PAKAIAN|Jeans|Celana Bahan
+PAKAIAN|Celana Bahan|Jeans
+PAKAIAN|Jaket|Sweater
+PAKAIAN|Sweater|Jaket
+PAKAIAN|Sandal|Sandal Jepit
+PAKAIAN|Sandal Jepit|Sandal
+PAKAIAN|Topi|Helm
+PAKAIAN|Helm|Topi
+PAKAIAN|Jas|Tuxedo
+PAKAIAN|Tuxedo|Jas
+PAKAIAN|Kaos|Singlet
+PAKAIAN|Singlet|Kaos
+PAKAIAN|Rok|Gaun
+PAKAIAN|Gaun|Rok
+PAKAIAN|Dasi|Pita
+PAKAIAN|Pita|Dasi
+PAKAIAN|Sneakers|Boots
+PAKAIAN|Boots|Sneakers
+TEKNOLOGI|Laptop|Komputer
+TEKNOLOGI|Komputer|Laptop
+TEKNOLOGI|Smartphone|Tablet
+TEKNOLOGI|Tablet|Smartphone
+TEKNOLOGI|Earphone|Headset
+TEKNOLOGI|Headset|Earphone
+TEKNOLOGI|Mouse|Trackpad
+TEKNOLOGI|Trackpad|Mouse
+TEKNOLOGI|Charger|Powerbank
+TEKNOLOGI|Powerbank|Charger
+TEKNOLOGI|Printer|Scanner
+TEKNOLOGI|Scanner|Printer
+TEKNOLOGI|Wifi|Bluetooth
+TEKNOLOGI|Bluetooth|Wifi
+TEKNOLOGI|Harddisk|Flashdisk
+TEKNOLOGI|Flashdisk|Harddisk
+TEKNOLOGI|Kamera|Handycam
+TEKNOLOGI|Handycam|Kamera
+TEKNOLOGI|Monitor|Televisi
+TEKNOLOGI|Televisi|Monitor
+TRANSPORTASI|Bus|Minibus
+TRANSPORTASI|Minibus|Bus
+TRANSPORTASI|Motor|Sepeda Listrik
+TRANSPORTASI|Sepeda Listrik|Motor
+TRANSPORTASI|Kapal|Ferry
+TRANSPORTASI|Ferry|Kapal
+TRANSPORTASI|Pesawat|Helikopter
+TRANSPORTASI|Helikopter|Pesawat
+TRANSPORTASI|Angkot|Taksi
+TRANSPORTASI|Taksi|Angkot
+TRANSPORTASI|Kereta|Tram
+TRANSPORTASI|Tram|Kereta
+TRANSPORTASI|Perahu|Kano
+TRANSPORTASI|Kano|Perahu
+TRANSPORTASI|Truk|Pickup
+TRANSPORTASI|Pickup|Truk
+TRANSPORTASI|Skateboard|Skuter
+TRANSPORTASI|Skuter|Skateboard
+TRANSPORTASI|Becak|Delman
+TRANSPORTASI|Delman|Becak
+ALAT TULIS|Jangka|Busur
+ALAT TULIS|Busur|Jangka
+ALAT TULIS|Label|Stiker
+ALAT TULIS|Stiker|Label
+ALAT TULIS|Tinta Bak|Tinta Stempel
+ALAT TULIS|Tinta Stempel|Tinta Bak
+ALAT TULIS|Papan Tulis|Whiteboard
+ALAT TULIS|Whiteboard|Papan Tulis
+ALAT TULIS|Cutter|Gunting
+ALAT TULIS|Gunting|Cutter
+ALAT TULIS|Kuas|Palet
+ALAT TULIS|Palet|Kuas
+ALAT TULIS|Buku Gambar|Sketchbook
+ALAT TULIS|Sketchbook|Buku Gambar
+ALAT TULIS|Lem Kertas|Double Tape
+ALAT TULIS|Double Tape|Lem Kertas
+ALAT TULIS|Nota|Kuitansi
+ALAT TULIS|Kuitansi|Nota
+ALAT TULIS|Amplop|Map Cokelat
+ALAT TULIS|Map Cokelat|Amplop
+BUAH|Duku|Langsat
+BUAH|Langsat|Duku
+BUAH|Rambutan|Kelengkeng
+BUAH|Kelengkeng|Rambutan
+BUAH|Manggis|Delima
+BUAH|Delima|Manggis
+BUAH|Sirsak|Srikaya
+BUAH|Srikaya|Sirsak
+BUAH|Matoa|Rambutan
+BUAH|Rambutan|Matoa
+BUAH|Pepaya|Labu
+BUAH|Labu|Pepaya
+BUAH|Plum|Kurma
+BUAH|Kurma|Plum
+BUAH|Jeruk Nipis|Jeruk Purut
+BUAH|Jeruk Purut|Jeruk Nipis
+BUAH|Kiwi|Belimbing
+BUAH|Belimbing|Kiwi
+BUAH|Buah Naga|Bit
+BUAH|Bit|Buah Naga
+BUAH|Kurma|Kismis
+BUAH|Kismis|Kurma
+BUAH|Kedondong|Mangga Muda
+BUAH|Mangga Muda|Kedondong
+BUAH|Blewah|Timun Suri
+BUAH|Timun Suri|Blewah
+BUAH|Cranberry|Blueberry
+BUAH|Blueberry|Cranberry
+BUAH|Jeruk Bali|Pamelo
+BUAH|Pamelo|Jeruk Bali
+HEWAN|Lebah|Tawon
+HEWAN|Tawon|Lebah
+HEWAN|Katak|Kodok
+HEWAN|Kodok|Katak
+HEWAN|Kura Kura|Penyu
+HEWAN|Penyu|Kura Kura
+HEWAN|Capung|Kupu Kupu
+HEWAN|Kupu Kupu|Capung
+HEWAN|Belalang|Jangkrik
+HEWAN|Jangkrik|Belalang
+HEWAN|Gurita|Cumi Cumi
+HEWAN|Cumi Cumi|Gurita
+HEWAN|Kepiting|Lobster
+HEWAN|Lobster|Kepiting
+HEWAN|Landak|Landak Semut
+HEWAN|Landak Semut|Landak
+HEWAN|Beruang|Panda
+HEWAN|Panda|Beruang
+HEWAN|Luwak|Musang
+HEWAN|Musang|Luwak
+HEWAN|Gagak|Burung Hantu
+HEWAN|Burung Hantu|Gagak
+HEWAN|Merpati|Dara
+HEWAN|Dara|Merpati
+HEWAN|Simpanse|Gorila
+HEWAN|Gorila|Simpanse
+HEWAN|Badak|Kuda Nil
+HEWAN|Kuda Nil|Badak
+HEWAN|Biawak|Komodo
+HEWAN|Komodo|Biawak
+MAKANAN|Sosis|Nugget
+MAKANAN|Nugget|Sosis
+MAKANAN|Tempura|Bakwan
+MAKANAN|Bakwan|Tempura
+MAKANAN|Risoles|Lumpia
+MAKANAN|Lumpia|Risoles
+MAKANAN|Pancake|Waffle
+MAKANAN|Waffle|Pancake
+MAKANAN|Onigiri|Lemper
+MAKANAN|Lemper|Onigiri
+MAKANAN|Serabi|Pukis
+MAKANAN|Pukis|Serabi
+MAKANAN|Macaroni|Fettuccine
+MAKANAN|Fettuccine|Macaroni
+MAKANAN|Brownies|Bolu
+MAKANAN|Bolu|Brownies
+MAKANAN|Pudding|Agar Agar
+MAKANAN|Agar Agar|Pudding
+MAKANAN|Soto|Rawon
+MAKANAN|Rawon|Soto
+MAKANAN|Pepes|Botok
+MAKANAN|Botok|Pepes
+MAKANAN|Seblak|Baso Aci
+MAKANAN|Baso Aci|Seblak
+MAKANAN|Croissant|Danish
+MAKANAN|Danish|Croissant
+MAKANAN|Nachos|Keripik
+MAKANAN|Keripik|Nachos
+MAKANAN|Laksa|Kwetiau
+MAKANAN|Kwetiau|Laksa
+MINUMAN|Bir|Ale
+MINUMAN|Ale|Bir
+MINUMAN|Wine|Champagne
+MINUMAN|Champagne|Wine
+MINUMAN|Teh Tarik|Teh Susu
+MINUMAN|Teh Susu|Teh Tarik
+MINUMAN|Bandrek|Bajigur
+MINUMAN|Bajigur|Bandrek
+MINUMAN|Es Teler|Es Campur
+MINUMAN|Es Campur|Es Teler
+MINUMAN|Lemonade|Infused Water
+MINUMAN|Infused Water|Lemonade
+MINUMAN|Macho|Latte Art
+MINUMAN|Latte Art|Macho
+MINUMAN|Wedang Jahe|Sekoteng
+MINUMAN|Sekoteng|Wedang Jahe
+MINUMAN|Soda Gembira|Float
+MINUMAN|Float|Soda Gembira
+MINUMAN|Air Kelapa|Isotonik
+MINUMAN|Isotonik|Air Kelapa
+OLAHARAGA|Yoga|Pilates
+OLAHARAGA|Pilates|Yoga
+OLAHARAGA|Fencing|Anggar
+OLAHARAGA|Anggar|Fencing
+OLAHARAGA|Surfing|Wakeboarding
+OLAHARAGA|Wakeboarding|Surfing
+OLAHARAGA|Golf|Mini Golf
+OLAHARAGA|Mini Golf|Golf
+OLAHARAGA|Rugby|American Football
+OLAHARAGA|American Football|Rugby
+OLAHARAGA|Judo|Jiu Jitsu
+OLAHARAGA|Jiu Jitsu|Judo
+OLAHARAGA|Muay Thai|Kickboxing
+OLAHARAGA|Kickboxing|Muay Thai
+OLAHARAGA|Bowling|Petanque
+OLAHARAGA|Petanque|Bowling
+OLAHARAGA|Balap Lari|Sprint
+OLAHARAGA|Sprint|Balap Lari
+OLAHARAGA|Softball|Baseball
+OLAHARAGA|Baseball|Softball
+PAKAIAN|Hoodie|Jumper
+PAKAIAN|Jumper|Hoodie
+PAKAIAN|Legging|Stocking
+PAKAIAN|Stocking|Legging
+PAKAIAN|Piyama|Baju Tidur
+PAKAIAN|Baju Tidur|Piyama
+PAKAIAN|Kebaya|Baju Kurung
+PAKAIAN|Baju Kurung|Kebaya
+PAKAIAN|Rompi|Vest
+PAKAIAN|Vest|Rompi
+PAKAIAN|Cardigan|Outer
+PAKAIAN|Outer|Cardigan
+PAKAIAN|Celana Pendek|Celana Dalam
+PAKAIAN|Celana Dalam|Celana Pendek
+PAKAIAN|Syal|Scaff
+PAKAIAN|Scaff|Syal
+PAKAIAN|Sarung Tangan|Kaos Tangan
+PAKAIAN|Kaos Tangan|Sarung Tangan
+PAKAIAN|Mukena|Jilbab
+PAKAIAN|Jilbab|Mukena
+TEKNOLOGI|Modem|Router
+TEKNOLOGI|Router|Modem
+TEKNOLOGI|Proyektor|Layar
+TEKNOLOGI|Layar|Proyektor
+TEKNOLOGI|Joystick|Gamepad
+TEKNOLOGI|Gamepad|Joystick
+TEKNOLOGI|CPU|Prosesor
+TEKNOLOGI|Prosesor|CPU
+TEKNOLOGI|SSD|Nvme
+TEKNOLOGI|Nvme|SSD
+TEKNOLOGI|Microphone|Clip On
+TEKNOLOGI|Clip On|Microphone
+TEKNOLOGI|Smartwatch|Smartband
+TEKNOLOGI|Smartband|Smartwatch
+TEKNOLOGI|Webcam|Kamera Cctv
+TEKNOLOGI|Kamera Cctv|Webcam
+TEKNOLOGI|VGA|GPU
+TEKNOLOGI|GPU|VGA
+TEKNOLOGI|Speaker|Soundbar
+TEKNOLOGI|Soundbar|Speaker
+TRANSPORTASI|Ferry|Speedboat
+TRANSPORTASI|Speedboat|Ferry
+TRANSPORTASI|Ojek|Bentor
+TRANSPORTASI|Bentor|Ojek
+TRANSPORTASI|Bajaj|Tuktuk
+TRANSPORTASI|Tuktuk|Bajaj
+TRANSPORTASI|Yacht|Kapal Pesiar
+TRANSPORTASI|Kapal Pesiar|Yacht
+TRANSPORTASI|Skuter|Otopet
+TRANSPORTASI|Otopet|Skuter
+TRANSPORTASI|Pesawat Tempur|Jet Pribadi
+TRANSPORTASI|Jet Pribadi|Pesawat Tempur
+TRANSPORTASI|Karavan|Motorhome
+TRANSPORTASI|Motorhome|Karavan
+TRANSPORTASI|Getek|Rakit
+TRANSPORTASI|Rakit|Getek
+TRANSPORTASI|KRL|MRT
+TRANSPORTASI|MRT|KRL

@@ -1,0 +1,28 @@
+name: undercover_game
+description: A party game like Undercover
+publish_to: 'none'
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+  lottie: ^3.1.0
+  audioplayers: ^6.6.0
+  confetti: ^0.8.0
+  firebase_core: ^3.13.0
+  cloud_firestore: ^5.6.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/words.txt
+    - assets/sounds/
